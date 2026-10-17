@@ -255,16 +255,6 @@ export const productos =[
         "image_url":"productos/bolso_para_laptop_beige.webp"
     },
      {
-        "id": 95,
-        "cod_product": "BP",
-        "name": "Batidor Portatil",
-        "units": 0,
-        "price": 14.0,
-        "category": "tecnología",
-        "delete": 0,
-        "image_url":"productos/batidor-espumador-recargable.webp"
-    },
-     {
         "id": 85,
         "cod_product": "PP",
         "name": "Porta Pasaporte",
@@ -322,16 +312,6 @@ export const productos =[
       },
       ]
     },
-     {
-        "id": 70,
-        "cod_product": "PDP",
-        "name": "Pulseras de Pareja",
-        "units": 0,
-        "price": 12.0,
-        "category": "accesorios de pareja",
-        "delete": 0,
-        "image_url":"productos/pulseras de pareja dalaz shop.webp"
-    },
       {
         "id": 79,
         "cod_product": "CDP",
@@ -372,56 +352,6 @@ export const productos =[
       
   ]
     },
-     {
-        "id": 77,
-        "cod_product": "MC",
-        "name": "Monedero Cat",
-        "units": 0,
-        "price": 15.0,
-        "category": "monederos",
-        "delete": 0,
-        "image_url":"productos/monedero_Cat.webp"
-    },
-     {
-        "id": 73,
-        "cod_product": "ADP",
-        "name": "Anillos de Pareja",
-        "units": 0,
-        "price": 8.0,
-        "category": "accesorios de pareja",
-        "delete": 0,
-        "variants": [
-                  {
-                    "variant_id": "AP",
-                    "type": "color",
-                    "value": "#000000",
-                    "name": "Anillos Principito",
-                    "stock": 0,
-                    "variant_price_adjust": 8.00,
-                    "variant_image_url": "productos/anillos_principito.webp"
-                  },
-                  {
-                    "variant_id": "ASL",
-                    "type": "color",
-               
-                    "value": "#000000",
-                    "name": "Anillos Sol y Luna",
-                    "stock": 0,
-                    "variant_price_adjust": 0.00,
-                    "variant_image_url": "productos/anillos_de_pareja.webp"
-                  }
-  ]
-    },
-    /*{
-        "id": 17,
-        "cod_product": "MLAN",
-        "name": "Monedero Largo Negro",
-        "units": 0,
-        "price": 12.0,
-        "category": "monederos",
-        "delete": 0,
-        "image_url":"productos/monedero_largo_negro.webp"
-    },*/
     {
         "id": 18,
         "cod_product": "BMP",
@@ -444,18 +374,6 @@ export const productos =[
     },
    
     {
-        "id": 28,
-        "cod_product": "PCDC",
-        "name": "Portacosmeticos de Corazon",
-        "units": 0,
-        "price": 10.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/portacosmeticos_corazones.webp"
-    },
-  
-   
-    {
         "id": 36,
         "cod_product": "COBL",
         "name": "Cartera Oval Blanca",
@@ -464,16 +382,6 @@ export const productos =[
         "category": "carteras y bolsos",
         "delete": 0,
         "image_url":"productos/cartera_oval_blanca.webp"
-    },
-    {
-        "id": 37,
-        "cod_product": "CDO",
-        "name": "Cartera De Ostra",
-        "units": 0,
-        "price": 20.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_de_ostra.webp"
     },
 
     {
@@ -506,16 +414,6 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/bota_tapa_pitillo.webp"
     },
-  /*  {
-        "id": 48,
-        "cod_product": "MLRA",
-        "name": "Monedero Largo Rosa",
-        "units": 0,
-        "price": 12.0,
-        "category": "monederos",
-        "delete": 0,
-        "image_url":"productos/monedero_largorosa.webp"
-    },*/
     {
         "id": 51,
         "cod_product": "MD",
@@ -554,47 +452,6 @@ export const productos =[
       }
       
         ]
-    },
-    {
-        "id": 62,
-        "cod_product": "CRNLM",
-        "name": "Cartera Rectangular Negra Lisa Mediana",
-        "units": 0,
-        "price": 30.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_rectangular_mediana_negra.webp"
-    },
-    {
-        "id": 63,
-        "cod_product": "CMPB",
-        "name": "Cartera Marron Pequeña",
-        "units": 0,
-        "price": 20.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_bandolera_marron.webp"
-    },
-    {
-        "id": 64,
-        "cod_product": "CMB",
-        "name": "Cartera Maxi",
-        "units": 0,
-        "price": 30.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_maxi.webp"
-    },
-    {
-        "id": 67,
-        "cod_product": "CNL",
-        "name": "Cartera Lunch",
-        "units": 0,
-        "price": 30.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_tipo_lonchera_negra.webp"
-
     },
     {
         "id": 68,
@@ -692,8 +549,8 @@ export const productos =[
         "id": 58,
         "cod_product": "MHDN",
         "name": "Monedero de Hojas Doradas ",
-        "units": 0,
-        "price": 14.0,
+        "units": 1,
+        "price": 16.0,
         "category": "monederos",
         "delete": 0,
         "variants":[
@@ -702,7 +559,7 @@ export const productos =[
         "type": "color",
         "value": "#c91919ff",
         "name": "Rojo",
-        "stock": 0,
+        "stock": 1,
         "variant_price_adjust": 0.00,
         "variant_image_url": "productos/monedero_largo_hojas_rojo.webp"
       },
@@ -717,20 +574,6 @@ export const productos =[
                 },
        
         ]
-    },
-   
-    
- 
-    {
-        "id": 72,
-        "cod_product": "CKVY",
-        "name": "Cartera KVY",
-        "units": 0,
-        "price": 35.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_kvy.webp"
-        
     },
     {
         "id": 78,
@@ -804,16 +647,6 @@ export const productos =[
         "image_url":"productos/tapa_pitillos.webp"
     },
     {
-        "id": 24,
-        "cod_product": "TBBB",
-        "name": "Tote Bag Beige con Bolsito",
-        "units": 0,
-        "price": 27.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/tote_bag_con_bolsito_1.webp"
-    },
-    {
         "id": 19,
         "cod_product": "APR",
         "name": "Anillo Piedra Redonda",
@@ -875,20 +708,7 @@ export const productos =[
         "price": 7.0,
         "category": "lentes de sol",
         "delete": 0,
-        "image_url":"productos/lentes_de_sol_de_pasta.webp"
-    },
-   
-    
-    {
-        "id": 53,
-        "cod_product": "BDC",
-        "name": "Billetera de Caballero",
-        "units": 3,
-        "price": 12.00,
-        "category": "billeteras",
-        "delete": 0,
-        "image_url":"productos/billetera_canguro.webp"
-        
+        "image_url":"productos/lentes_de_pasta.webp"
     },
      {
         "id": 103,
@@ -922,35 +742,6 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/bolso_de_caballero_pequeño.webp"
     },
-  
-   /* {
-        "id": 42,
-        "cod_product": "CBN",
-        "name": "Cartera Boho ",
-        "units": 0,
-        "price": 23.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "variants":[
-             {
-        "variant_id": "CBM",
-        "type": "color",
-        "value": "#000000",
-        "name": "Marron",
-        "stock": 6,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "https://placehold.co/400x300/6B7280/ffffff?text=Gris+Grafito"
-      },   {
-        "variant_id": "CBN",
-        "type": "color",
-        "value": "#000000",
-        "name": "Negro",
-        "stock": 6,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "https://placehold.co/400x300/6B7280/ffffff?text=Gris+Grafito"
-      }
-        ]
-    },*/
     {
         "id": 75,
         "cod_product": "BM",
@@ -960,16 +751,6 @@ export const productos =[
         "category": "carteras y bolsos",
         "delete": 0,
         "image_url":"productos/bolso_para_manicurista.webp"
-    },
-     {
-        "id": 105,
-        "cod_product": "BPL",
-        "name": "Base para Laptop",
-        "units": 2,
-        "price": 12.0,
-        "category": "tecnología",
-        "delete": 0,
-        "image_url":"productos/base_para_laptop.webp"
     },
     {
         "id": 55,
@@ -1143,16 +924,6 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/kit_para_rizos.webp"
     },
-
-   /* {
-        "id": 82,
-        "cod_product": "LSH",
-        "name": "Lentes de Sol Hexagonales",
-        "units": 1,
-        "price": 10.0,
-        "category": "lentes de sol",
-        "delete": 0
-    },*/
     {
         "id": 83,
         "cod_product": "LST",
@@ -1231,24 +1002,6 @@ export const productos =[
       },
         ]
     },
-   /* {
-        "id": 87,
-        "cod_product": "BHM",
-        "name": "Bolsas Holograficas Medianas (Pack 50 unid)",
-        "units": 2,
-        "price": 10.0,
-        "category": "papeleria",
-        "delete": 0
-    },*/
-  /*  {
-        "id": 88,
-        "cod_product": "TPP",
-        "name": "Tarjetas para Presupuesto",
-        "units": 3,
-        "price": 3.0,
-        "category": "papeleria",
-        "delete": 0
-    },*/
     {
         "id": 89,
         "cod_product": "SPAF",
@@ -1263,11 +1016,21 @@ export const productos =[
         "id": 90,
         "cod_product": "BBI",
         "name": "Cartera Ima",
-        "units": 0,
-        "price": 18.0,
+        "units": 2,
+        "price": 17.0,
         "category": "carteras y bolsos",
         "delete": 0,
           "variants": [
+            {
+        "variant_id": "BBIN",
+        "type": "color",
+        "value": "#000000",
+        "name": "Negro",
+        "stock": 2,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/cartera_ima_negro.webp"
+      }
+      ,
       {
         "variant_id": "BBIC",
         "type": "color",
@@ -1277,16 +1040,7 @@ export const productos =[
         "variant_price_adjust": 0.00,
         "variant_image_url": "productos/cartera_ima_crema.webp"
       },
-      {
-        "variant_id": "BBIN",
-        "type": "color",
-        "value": "#000000",
-        "name": "Negro",
-        "stock": 0,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "productos/cartera_ima_negro.webp"
-      }
-      ,
+      
       {
         "variant_id": "BBIO",
         "type": "color",
@@ -1336,27 +1090,7 @@ export const productos =[
         ]
         
     },
-    
     {
-        "id": 93,
-        "cod_product": "MFM",
-        "name": "Monedero Flowers Morado",
-        "units": 0,
-        "price": 16.0,
-        "category": "monederos",
-        "delete": 0,
-        "image_url": "productos/monedero_morado_flowers.webp",
-    },
-   
-   /* {
-        "id": 85,
-        "cod_product": "GDSN",
-        "name": "Gorro de Satin Negro",
-        "units": 3,
-        "price": 6.0,
-        "category": "haircare",
-        "delete": 0
-    }, */ {
         "id": 96,
         "cod_product": "FPL",
         "name": "Funda para Laptop",
@@ -1449,7 +1183,181 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/anillo-piedra-cuadrada-plateado.webp"
     },
+    // --- PRODUCTOS CON 0 UNIDADES O STOCK ---
      {
+        "id": 95,
+        "cod_product": "BP",
+        "name": "Batidor Portatil",
+        "units": 0,
+        "price": 14.0,
+        "category": "tecnología",
+        "delete": 0,
+        "image_url":"productos/batidor-espumador-recargable.webp"
+    },
+    {
+        "id": 70,
+        "cod_product": "PDP",
+        "name": "Pulseras de Pareja",
+        "units": 0,
+        "price": 12.0,
+        "category": "accesorios de pareja",
+        "delete": 0,
+        "image_url":"productos/pulseras de pareja dalaz shop.webp"
+    },
+     {
+        "id": 77,
+        "cod_product": "MC",
+        "name": "Monedero Cat",
+        "units": 0,
+        "price": 15.0,
+        "category": "monederos",
+        "delete": 0,
+        "image_url":"productos/monedero_Cat.webp"
+    },
+     {
+        "id": 73,
+        "cod_product": "ADP",
+        "name": "Anillos de Pareja",
+        "units": 0,
+        "price": 8.0,
+        "category": "accesorios de pareja",
+        "delete": 0,
+        "variants": [
+                  {
+                    "variant_id": "AP",
+                    "type": "color",
+                    "value": "#000000",
+                    "name": "Anillos Principito",
+                    "stock": 0,
+                    "variant_price_adjust": 8.00,
+                    "variant_image_url": "productos/anillos_principito.webp"
+                  },
+                  {
+                    "variant_id": "ASL",
+                    "type": "color",
+               
+                    "value": "#000000",
+                    "name": "Anillos Sol y Luna",
+                    "stock": 0,
+                    "variant_price_adjust": 0.00,
+                    "variant_image_url": "productos/anillos_de_pareja.webp"
+                  }
+  ]
+    },
+    {
+        "id": 28,
+        "cod_product": "PCDC",
+        "name": "Portacosmeticos de Corazon",
+        "units": 0,
+        "price": 10.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/portacosmeticos_corazones.webp"
+    },
+    {
+        "id": 37,
+        "cod_product": "CDO",
+        "name": "Cartera De Ostra",
+        "units": 0,
+        "price": 20.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_de_ostra.webp"
+    },
+    {
+        "id": 62,
+        "cod_product": "CRNLM",
+        "name": "Cartera Rectangular Negra Lisa Mediana",
+        "units": 0,
+        "price": 30.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_rectangular_mediana_negra.webp"
+    },
+    {
+        "id": 63,
+        "cod_product": "CMPB",
+        "name": "Cartera Marron Pequeña",
+        "units": 0,
+        "price": 20.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_bandolera_marron.webp"
+    },
+    {
+        "id": 64,
+        "cod_product": "CMB",
+        "name": "Cartera Maxi",
+        "units": 0,
+        "price": 30.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_maxi.webp"
+    },
+    {
+        "id": 67,
+        "cod_product": "CNL",
+        "name": "Cartera Lunch",
+        "units": 0,
+        "price": 30.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_tipo_lonchera_negra.webp"
+
+    },
+    {
+        "id": 72,
+        "cod_product": "CKVY",
+        "name": "Cartera KVY",
+        "units": 0,
+        "price": 35.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_kvy.webp"
+        
+    },
+    {
+        "id": 24,
+        "cod_product": "TBBB",
+        "name": "Tote Bag Beige con Bolsito",
+        "units": 0,
+        "price": 27.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/tote_bag_con_bolsito_1.webp"
+    },
+    {
+        "id": 53,
+        "cod_product": "BDC",
+        "name": "Billetera de Caballero",
+        "units": 0,
+        "price": 12.00,
+        "category": "billeteras",
+        "delete": 0,
+        "image_url":"productos/billetera_canguro.webp"
+        
+    },
+     {
+        "id": 105,
+        "cod_product": "BPL",
+        "name": "Base para Laptop",
+        "units": 0,
+        "price": 12.0,
+        "category": "tecnología",
+        "delete": 0,
+        "image_url":"productos/base_para_laptop.webp"
+    },
+    {
+        "id": 93,
+        "cod_product": "MFM",
+        "name": "Monedero Flowers Morado",
+        "units": 0,
+        "price": 16.0,
+        "category": "monederos",
+        "delete": 0,
+        "image_url": "productos/monedero_morado_flowers.webp",
+    },
+    {
         "id": 94,
         "cod_product": "MRL",
         "name": "Monedero Lane",
@@ -1459,5 +1367,4 @@ export const productos =[
         "delete": 0,
         "image_url": "productos/monedero_largo_rojo_bourbon.webp",
       }
-    ,
 ]
