@@ -26,7 +26,7 @@ export const productos =[
         "id": 107,
         "cod_product": "MCM",
         "name": "Monedero Carmen",
-        "units": 1,
+        "units": 0,
         "price": 15.0,
         "category": "monederos",
         "delete": 0,
@@ -239,7 +239,7 @@ export const productos =[
         "cod_product": "BVB",
         "name": "Bolso Viajero Puffy",
         "units": 1,
-        "price": 45.0,
+        "price": 40.0,
         "category": "carteras y bolsos",
         "delete": 0,
         "image_url":"productos/bolso-viajero-puffy-beige.webp"
@@ -496,9 +496,9 @@ export const productos =[
     {
         "id": 38,
         "cod_product": "CRZA",
-        "name": "Cartera Rectangular ZigZag Azul",
-        "units": 1,
-        "price": 18.0,
+        "name": "Cartera Blue",
+        "units": 0,
+        "price": 20.0,
         "category": "carteras y bolsos",
         "delete": 0,
         "image_url":"productos/cartera_bandolera_azul_zigzag.webp"
@@ -640,7 +640,7 @@ export const productos =[
         "id": 46,
         "cod_product": "TPTS",
         "name": "Tapas Para Termo Stanley",
-        "units": 7,
+        "units": 0,
         "price": 4.0,
         "category": "accesorios para termos",
         "delete": 0,
@@ -1367,4 +1367,4 @@ export const productos =[
         "delete": 0,
         "image_url": "productos/monedero_largo_rojo_bourbon.webp",
       }
-]
+    ]
