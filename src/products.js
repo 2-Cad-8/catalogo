@@ -1,4 +1,4 @@
-//last id 109 NEXT AVAILABLE> 110
+//last id 110 NEXT AVAILABLE> 111
 
 export const productos =[
    {
@@ -129,13 +129,23 @@ export const productos =[
     {
         "id": 92,
         "cod_product": "MRP",
-        "name": "Monedero Rosa Palo con detalles de tachuela",
+        "name": "Monedero Tora",
         "units": 1,
         "price": 15.0,
         "category": "monederos",
         "delete": 0,
         "image_url": "productos/monedero_rosa_palo_tachuelas.webp",
     },
+      {
+        "id": 110,
+        "cod_product": "GDP",
+        "name": "Gorro Pescador",
+        "units": 1,
+        "price": 13.0,
+        "category": "accesorios para dama",
+        "delete": 0,
+        "image_url": "productos/gorro_pescador.webp",
+    },,
     {
         "id":98,
         "cod_product": "RPDRG",
@@ -181,7 +191,7 @@ export const productos =[
         "id": 80,
         "cod_product": "GDD",
         "name": "Gorras de Dama",
-        "units": 1,
+        "units": 4,
         "price": 13.0,
         "category": "accesorios para dama",
         "delete": 0,
@@ -192,25 +202,34 @@ export const productos =[
         "type": "color",
         "value": "#FFFFE8",
         "name": "Gorra Doggy",
-        "stock": 6,
+        "stock": 1,
         "variant_price_adjust": 0.00,
         "variant_image_url": "productos/Gorra_doggy.webp"
       },{
         "variant_id": "GDDG",
         "type": "color",
         "value": "#C49B12",
-        "name": "Gorra Girasoles",
-        "stock": 0,
+        "name": "Gorra Girasoles Mostaza",
+        "stock": 1,
         "variant_price_adjust": 0.00,
         "variant_image_url": "productos/gorra-de-dama-amarilla-mostaza.webp"
       },{
-        "variant_id": "GOA",
+        "variant_id": "GDGA",
+        "type": "color",
+        "value": "#4c5d88",
+        "name": "Gorra Girasoles Azul",
+        "stock": 1,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/girasol_azul.webp"
+      },
+      {
+        "variant_id": "GDGV",
         "type": "color",
         "value": "#000000",
-        "name": "Gorra Adidas Original",
+        "name": "Gorra Good Vibes",
         "stock": 1,
-        "variant_price_adjust": 25.00,
-        "variant_image_url": "productos/gorra_adidas.webp"
+        "variant_price_adjust": 14.00,
+        "variant_image_url": "productos/gorra_good_vibes.webp"
       },
         ]
     },
