@@ -1,6 +1,9 @@
-//last id 110 NEXT AVAILABLE> 111
+//last id 111 NEXT AVAILABLE> 112
 
 export const productos =[
+   // ==========================================
+   // 1. PRODUCTOS DISPONIBLES (STOCK > 0)
+   // ==========================================
    {
         "id": 1,
         "cod_product": "MLR",
@@ -21,17 +24,6 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/mechador.webp"
     },
-    
-    {
-        "id": 107,
-        "cod_product": "MCM",
-        "name": "Monedero Carmen",
-        "units": 0,
-        "price": 15.0,
-        "category": "monederos",
-        "delete": 0,
-        "image_url": "productos/monedero_carmen.webp",
-      },
       {
         "id": 108,
         "cod_product": "MN",
@@ -96,6 +88,7 @@ export const productos =[
         "variant_price_adjust": 0.00,
         "variant_image_url": "productos/tarjeteros.webp"
       },
+  
        {
         "variant_id": "TRA",
         "type": "color",
@@ -116,7 +109,27 @@ export const productos =[
       }
     ],
     },
-{
+        {
+        "id": 63,
+        "cod_product": "CN",
+        "name": "Cartera Noir",
+        "units": 1,
+        "price": 20.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_noir.webp"
+    },
+    {
+        "id": 111,
+        "cod_product": "CT",
+        "name": "Cartera Trix",
+        "units": 1,
+        "price": 28.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_trix.webp"
+    },
+    {
         "id": 91,
         "cod_product": "MVP",
         "name": "Monedero Lima",
@@ -136,7 +149,7 @@ export const productos =[
         "delete": 0,
         "image_url": "productos/monedero_rosa_palo_tachuelas.webp",
     },
-      {
+    {
         "id": 110,
         "cod_product": "GDP",
         "name": "Gorro Pescador",
@@ -145,7 +158,47 @@ export const productos =[
         "category": "accesorios para dama",
         "delete": 0,
         "image_url": "productos/gorro_pescador.webp",
-    },,
+    },
+    {
+        "id": 28,
+        "cod_product": "PCDC",
+        "name": "Porta Cosméticos",
+        "units": 1,
+        "price": 12.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "variants":[
+                        {
+        "variant_id": "PDC",
+        "type": "color",
+        "value": "rgb(175, 22, 22)",
+        "name": "Modelo Corazon",
+        "stock": 1,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/portacosmeticos_corazones.webp"
+      },
+      
+                          {
+        "variant_id": "PDR",
+        "type": "color",
+        "value": "#299841",
+        "name": "Modelo Raya",
+        "stock": 1,
+        "variant_price_adjust": 16.00,
+        "variant_image_url": "productos/portacosmeticos_raya.webp"
+      },
+                         {
+        "variant_id": "PDAP",
+        "type": "color",
+        "value": "#5e3416",
+        "name": "Modelo Animal Print",
+        "stock": 1,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/portacosmeticos_animal_print.webp"
+      },
+      
+        ]
+    },
     {
         "id":98,
         "cod_product": "RPDRG",
@@ -187,7 +240,8 @@ export const productos =[
 
         ]
     },
-       {
+    
+    {
         "id": 80,
         "cod_product": "GDD",
         "name": "Gorras de Dama",
@@ -301,36 +355,6 @@ export const productos =[
         "variant_image_url": "productos/porta-pasaporte-azul.webp"
       }]
     },
-     
-    {
-        "id": 69,
-        "cod_product": "LLDP",
-        "name": "Llaveros de Pareja",
-        "units": 2,
-        "price": 6.0,
-        "category": "accesorios de pareja",
-        "delete": 0,
-        "variants": [
-         {
-        "variant_id": "LLR",
-        "type": "color",
-        "value": "#000000",
-        "name": "Llaveros de rompecabezas",
-        "stock": 1,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "productos/llaveros_pareja_puzzle.webp"
-      } ,
-      {
-        "variant_id": "LLG",
-        "type": "color",
-        "value": "#000000",
-        "name": "Llavero de gatos",
-        "stock": 0,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "productos/llavero_parejas_gatos.webp"
-      },
-      ]
-    },
       {
         "id": 79,
         "cod_product": "CDP",
@@ -381,17 +405,6 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/bolso_manicurista_plus.webp"
     },
-    {
-        "id": 22,
-        "cod_product": "TBBC",
-        "name": "Tote Bag Beige Clasica",
-        "units": 1,
-        "price": 23.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/tote_clasica.webp"
-    },
-   
     {
         "id": 36,
         "cod_product": "COBL",
@@ -501,28 +514,6 @@ export const productos =[
       }
         ]
     },
-   
-    {
-        "id": 71,
-        "cod_product": "CRMT",
-        "name": "Cartera Terracota",
-        "units": 1,
-        "price": 27.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_marron_terracota_mediana.webp"
-    },
-    {
-        "id": 38,
-        "cod_product": "CRZA",
-        "name": "Cartera Blue",
-        "units": 0,
-        "price": 20.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_bandolera_azul_zigzag.webp"
-    },
-   
     {
         "id": 76,
         "cod_product": "CDN",
@@ -563,13 +554,12 @@ export const productos =[
       
         ]
     },
-   
     {
         "id": 58,
         "cod_product": "MHDN",
         "name": "Monedero de Hojas Doradas ",
         "units": 1,
-        "price": 16.0,
+        "price": 17.0,
         "category": "monederos",
         "delete": 0,
         "variants":[
@@ -603,15 +593,6 @@ export const productos =[
         "category": "carteras y bolsos",
         "delete": 0,
         "variants":[
-                          {
-        "variant_id": "CNN",
-        "type": "color",
-        "value": "#000000",
-        "name": "Negro",
-        "stock": 6,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "productos/cartera_nuditos_negra.webp"
-      },
                         {
         "variant_id": "CNM",
         "type": "color",
@@ -620,7 +601,17 @@ export const productos =[
         "stock": 6,
         "variant_price_adjust": 0.00,
         "variant_image_url": "productos/cartera_nuva_marron.webp"
-      }
+      },
+      
+                          {
+        "variant_id": "CNN",
+        "type": "color",
+        "value": "#000000",
+        "name": "Negro",
+        "stock": 0,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/cartera_nuditos_negra.webp"
+      },
       
         ]
     },
@@ -656,16 +647,6 @@ export const productos =[
         "image_url":"productos/cartera-tote-negra.webp"
     },
     {
-        "id": 46,
-        "cod_product": "TPTS",
-        "name": "Tapas Para Termo Stanley",
-        "units": 0,
-        "price": 4.0,
-        "category": "accesorios para termos",
-        "delete": 0,
-        "image_url":"productos/tapa_pitillos.webp"
-    },
-    {
         "id": 19,
         "cod_product": "APR",
         "name": "Anillo Piedra Redonda",
@@ -678,15 +659,13 @@ export const productos =[
     {
         "id": 56,
         "cod_product": "PNDM",
-        "name": "Portacosméticos negro de Malla",
+        "name": "Porta cosméticos negro de Malla",
         "units": 4,
         "price": 15.0,
         "category": "carteras y bolsos",
         "delete": 0,
         "image_url":"productos/portacosmeticos_malla.webp"
     },
- 
-   
     {
         "id": 21,
         "cod_product": "ANPC",
@@ -707,7 +686,6 @@ export const productos =[
         "delete": 0,
         "image_url": "productos/monedero_rosa_de_hoja.webp",
     },
-  
     {
         "id": 44,
         "cod_product": "SCG",
@@ -718,7 +696,6 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/straps_gruesos.webp"
     },
-   
     {
         "id": 30,
         "cod_product": "LSDP",
@@ -796,7 +773,7 @@ export const productos =[
         "cod_product": "PDC",
         "name": "Pulseras de Caballero",
         "units": 10,
-        "price": 11.0,
+        "price": 10.0,
         "category": "accesorios para caballeros",
         "delete": 0,
         "variants":[
@@ -903,7 +880,6 @@ export const productos =[
       }
         ]
     },
-  
     {
         "id": 43,
         "cod_product": "SCF",
@@ -1139,7 +1115,6 @@ export const productos =[
               },
         ]
     },
-
    { 
         "id":99,
         "cod_product": "IPM",
@@ -1202,7 +1177,21 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/anillo-piedra-cuadrada-plateado.webp"
     },
-    // --- PRODUCTOS CON 0 UNIDADES O STOCK ---
+    
+
+   // ==========================================
+   // 2. PRODUCTOS AGOTADOS (UNITS === 0)
+   // ==========================================
+    {
+        "id": 107,
+        "cod_product": "MCM",
+        "name": "Monedero Carmen",
+        "units": 0,
+        "price": 15.0,
+        "category": "monederos",
+        "delete": 0,
+        "image_url": "productos/monedero_carmen.webp",
+      },
      {
         "id": 95,
         "cod_product": "BP",
@@ -1222,16 +1211,6 @@ export const productos =[
         "category": "accesorios de pareja",
         "delete": 0,
         "image_url":"productos/pulseras de pareja dalaz shop.webp"
-    },
-     {
-        "id": 77,
-        "cod_product": "MC",
-        "name": "Monedero Cat",
-        "units": 0,
-        "price": 15.0,
-        "category": "monederos",
-        "delete": 0,
-        "image_url":"productos/monedero_Cat.webp"
     },
      {
         "id": 73,
@@ -1263,46 +1242,7 @@ export const productos =[
                   }
   ]
     },
-    {
-        "id": 28,
-        "cod_product": "PCDC",
-        "name": "Portacosmeticos de Corazon",
-        "units": 0,
-        "price": 10.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/portacosmeticos_corazones.webp"
-    },
-    {
-        "id": 37,
-        "cod_product": "CDO",
-        "name": "Cartera De Ostra",
-        "units": 0,
-        "price": 20.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_de_ostra.webp"
-    },
-    {
-        "id": 62,
-        "cod_product": "CRNLM",
-        "name": "Cartera Rectangular Negra Lisa Mediana",
-        "units": 0,
-        "price": 30.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_rectangular_mediana_negra.webp"
-    },
-    {
-        "id": 63,
-        "cod_product": "CMPB",
-        "name": "Cartera Marron Pequeña",
-        "units": 0,
-        "price": 20.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_bandolera_marron.webp"
-    },
+  
     {
         "id": 64,
         "cod_product": "CMB",
@@ -1314,17 +1254,6 @@ export const productos =[
         "image_url":"productos/cartera_maxi.webp"
     },
     {
-        "id": 67,
-        "cod_product": "CNL",
-        "name": "Cartera Lunch",
-        "units": 0,
-        "price": 30.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_tipo_lonchera_negra.webp"
-
-    },
-    {
         "id": 72,
         "cod_product": "CKVY",
         "name": "Cartera KVY",
@@ -1334,16 +1263,6 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/cartera_kvy.webp"
         
-    },
-    {
-        "id": 24,
-        "cod_product": "TBBB",
-        "name": "Tote Bag Beige con Bolsito",
-        "units": 0,
-        "price": 27.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/tote_bag_con_bolsito_1.webp"
     },
     {
         "id": 53,
@@ -1367,16 +1286,6 @@ export const productos =[
         "image_url":"productos/base_para_laptop.webp"
     },
     {
-        "id": 93,
-        "cod_product": "MFM",
-        "name": "Monedero Flowers Morado",
-        "units": 0,
-        "price": 16.0,
-        "category": "monederos",
-        "delete": 0,
-        "image_url": "productos/monedero_morado_flowers.webp",
-    },
-    {
         "id": 94,
         "cod_product": "MRL",
         "name": "Monedero Lane",
@@ -1385,5 +1294,139 @@ export const productos =[
         "category": "monederos",
         "delete": 0,
         "image_url": "productos/monedero_largo_rojo_bourbon.webp",
-      }
-    ]
+      },
+
+   // ==========================================
+   // 3. PRODUCTOS COMENTADOS (DESACTIVADOS)
+   // ==========================================
+    /*{
+        "id": 69,
+        "cod_product": "LLDP",
+        "name": "Llaveros de Pareja",
+        "units": 2,
+        "price": 6.0,
+        "category": "accesorios de pareja",
+        "delete": 0,
+        "variants": [
+         {
+        "variant_id": "LLR",
+        "type": "color",
+        "value": "#000000",
+        "name": "Llaveros de rompecabezas",
+        "stock": 1,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/llaveros_pareja_puzzle.webp"
+      } ,
+      {
+        "variant_id": "LLG",
+        "type": "color",
+        "value": "#000000",
+        "name": "Llavero de gatos",
+        "stock": 0,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/llavero_parejas_gatos.webp"
+      },
+      ]
+    },*/
+    /*{
+        "id": 22,
+        "cod_product": "TBBC",
+        "name": "Tote Bag Beige Clasica",
+        "units": 0,
+        "price": 23.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/tote_clasica.webp"
+    },*/
+   /* {
+        "id": 71,
+        "cod_product": "CRMT",
+        "name": "Cartera Terracota",
+        "units": 0,
+        "price": 28.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_marron_terracota_mediana.webp"
+    },
+    {
+        "id": 38,
+        "cod_product": "CRZA",
+        "name": "Cartera Blue",
+        "units": 0,
+        "price": 20.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_bandolera_azul_zigzag.webp"
+    },*/
+   /* {
+        "id": 46,
+        "cod_product": "TPTS",
+        "name": "Tapas Para Termo Stanley",
+        "units": 0,
+        "price": 4.0,
+        "category": "accesorios para termos",
+        "delete": 0,
+        "image_url":"productos/tapa_pitillos.webp"
+    },*/
+     /*{
+        "id": 77,
+        "cod_product": "MC",
+        "name": "Monedero Cat",
+        "units": 0,
+        "price": 15.0,
+        "category": "monederos",
+        "delete": 0,
+        "image_url":"productos/monedero_Cat.webp"
+    },*/
+   /* {
+        "id": 37,
+        "cod_product": "CDO",
+        "name": "Cartera De Ostra",
+        "units": 0,
+        "price": 20.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_de_ostra.webp"
+    },*/
+    /*{
+        "id": 62,
+        "cod_product": "CRNLM",
+        "name": "Cartera Rectangular Negra Lisa Mediana",
+        "units": 0,
+        "price": 30.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_rectangular_mediana_negra.webp"
+    },*/
+   /* {
+        "id": 67,
+        "cod_product": "CNL",
+        "name": "Cartera Lunch",
+        "units": 0,
+        "price": 30.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_tipo_lonchera_negra.webp"
+
+    },*/
+    /*{
+        "id": 24,
+        "cod_product": "TBBB",
+        "name": "Tote Bag Beige con Bolsito",
+        "units": 0,
+        "price": 27.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/tote_bag_con_bolsito_1.webp"
+    },*/
+  /*  {
+        "id": 93,
+        "cod_product": "MFM",
+        "name": "Monedero Flowers Morado",
+        "units": 0,
+        "price": 16.0,
+        "category": "monederos",
+        "delete": 0,
+        "image_url": "productos/monedero_morado_flowers.webp",
+    },*/
+]
