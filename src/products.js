@@ -1,4 +1,4 @@
-//last id 111 NEXT AVAILABLE> 112
+//last id 115 NEXT AVAILABLE> 116
 
 export const productos =[
    // ==========================================
@@ -168,17 +168,8 @@ export const productos =[
         "category": "carteras y bolsos",
         "delete": 0,
         "variants":[
-                        {
-        "variant_id": "PDC",
-        "type": "color",
-        "value": "rgb(175, 22, 22)",
-        "name": "Modelo Corazon",
-        "stock": 1,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "productos/portacosmeticos_corazones.webp"
-      },
-      
-                          {
+           
+        {
         "variant_id": "PDR",
         "type": "color",
         "value": "#299841",
@@ -195,6 +186,15 @@ export const productos =[
         "stock": 1,
         "variant_price_adjust": 0.00,
         "variant_image_url": "productos/portacosmeticos_animal_print.webp"
+      },
+         {
+        "variant_id": "PDC",
+        "type": "color",
+        "value": "rgb(175, 22, 22)",
+        "name": "Modelo Corazon",
+        "stock": 1,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/portacosmeticos_corazones.webp"
       },
       
         ]
@@ -245,21 +245,13 @@ export const productos =[
         "id": 80,
         "cod_product": "GDD",
         "name": "Gorras de Dama",
-        "units": 4,
+        "units": 3,
         "price": 13.0,
         "category": "accesorios para dama",
         "delete": 0,
         "variants": [
       
-      {
-        "variant_id": "GDDP",
-        "type": "color",
-        "value": "#FFFFE8",
-        "name": "Gorra Doggy",
-        "stock": 1,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "productos/Gorra_doggy.webp"
-      },{
+     {
         "variant_id": "GDDG",
         "type": "color",
         "value": "#C49B12",
@@ -280,10 +272,19 @@ export const productos =[
         "variant_id": "GDGV",
         "type": "color",
         "value": "#000000",
-        "name": "Gorra Good Vibes",
+        "name": "Gorra Chill Vibes",
         "stock": 1,
         "variant_price_adjust": 14.00,
         "variant_image_url": "productos/gorra_good_vibes.webp"
+      },
+       {
+        "variant_id": "GDDP",
+        "type": "color",
+        "value": "#FFFFE8",
+        "name": "Gorra Doggy",
+        "stock": 0,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/Gorra_doggy.webp"
       },
         ]
     },
@@ -677,6 +678,16 @@ export const productos =[
         "image_url":"productos/anillos_de_caballero.webp"
     },
     {
+        "id": 115,
+        "cod_product": "ADD",
+        "name": "Anillos de Dama",
+        "units": 4,
+        "price": 8.0,
+        "category": "accesorios para dama",
+        "delete": 0,
+        "image_url":"productos/anillos_dama.webp"
+    },
+    {
         "id": 61,
         "cod_product": "MPHR",
         "name": "Monedero Pequeño Hoja Rosa",
@@ -738,6 +749,36 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/bolso_de_caballero_pequeño.webp"
     },
+    {
+        "id": 112,
+        "cod_product": "BDM",
+        "name": "Bolso de Mimbre",
+        "units": 1,
+        "price": 16.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/bolso_mimbre.webp"
+    }, 
+    {
+        "id": 113,
+        "cod_product": "CBP",
+        "name": "Cartera Baguette Patente",
+        "units": 1,
+        "price": 16.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/baguette_roja.webp"
+    }, 
+    {
+        "id": 114,
+        "cod_product": "CB",
+        "name": "Cartera Boho",
+        "units": 1,
+        "price": 23.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/boho.webp"
+    }, 
     {
         "id": 75,
         "cod_product": "BM",
