@@ -1,4 +1,4 @@
-//last id 115 NEXT AVAILABLE> 116
+//last id 116 NEXT AVAILABLE> 117
 
 export const productos =[
    // ==========================================
@@ -13,6 +13,35 @@ export const productos =[
         "category": "monederos",
         "delete": 0,
         "image_url":"productos/MLR.webp"
+    },
+    {
+        "id": 116,
+        "cod_product": "TCC",
+        "name": "Tazas Cute ",
+        "units": 2,
+        "price": 20.0,
+        "category": "otros",
+        "delete": 0,
+       "variants": [
+      {
+        "variant_id": "TK",
+        "type": "color",
+        "value": "#cc984f",
+        "name": "Taza Kitty",
+        "stock": 6,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/taza_kitty.webp"
+      },
+       {
+        "variant_id": "TS",
+        "type": "color",
+        "value": "#f37bbb",
+        "name": "Taza Samba",
+        "stock": 6,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/taza_samba.webp"
+      },
+    ]
     },
    {
         "id": 109,
@@ -192,7 +221,7 @@ export const productos =[
         "type": "color",
         "value": "rgb(175, 22, 22)",
         "name": "Modelo Corazon",
-        "stock": 1,
+        "stock": 0,
         "variant_price_adjust": 0.00,
         "variant_image_url": "productos/portacosmeticos_corazones.webp"
       },
@@ -373,16 +402,15 @@ export const productos =[
         "stock": 1,
         "variant_price_adjust": 0.00,
         "variant_image_url": "productos/collar_puzzle.webp"
-      },
-            {
-        "variant_id": "CCME",
-        "type": "color",
-        "value": "#000000",
-        "name": "Collar Manos Entrelazadas",
-        "stock": 0,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "productos/collar_manos_entrelazadas.webp"
-      },
+      },   {
+                "variant_id": "CDPC",
+                "type": "color",
+                "value": "#000000",
+                "name": "Collar Llave y Candado",
+                "stock": 1,
+                "variant_price_adjust": 0.00,
+                "variant_image_url": "productos/cadena_pareja_llave.webp"
+            },
       {
         "variant_id": "CI",
         "type": "color",
@@ -479,7 +507,7 @@ export const productos =[
         "type": "color",
         "value": "#971414ff",
         "name": "Rojo ",
-        "stock": 0,
+        "stock": 3,
         "variant_price_adjust": 0.00,
         "variant_image_url": " productos/monedero_danna_rojo.webp",
       }
@@ -732,7 +760,7 @@ export const productos =[
         "id": 104,
         "cod_product": "BDCSM",
         "name": "Billetera Steve Maden",
-        "units": 1,
+        "units": 0,
         "price": 35.00,
         "category": "billeteras",
         "delete": 0,
@@ -764,10 +792,10 @@ export const productos =[
         "cod_product": "CBP",
         "name": "Cartera Baguette Patente",
         "units": 1,
-        "price": 16.0,
+        "price": 20.0,
         "category": "carteras y bolsos",
         "delete": 0,
-        "image_url":"productos/baguette_roja.webp"
+        "image_url":"productos/cartera_baguette_negra.webp"
     }, 
     {
         "id": 114,
@@ -793,7 +821,7 @@ export const productos =[
         "id": 55,
         "cod_product": "PDCF",
         "name": "Pulseras de Caballeo Finas",
-        "units": 3,
+        "units": 0,
         "price": 7.0,
         "category": "accesorios para caballeros",
         "delete": 0,
@@ -1227,8 +1255,8 @@ export const productos =[
         "id": 107,
         "cod_product": "MCM",
         "name": "Monedero Carmen",
-        "units": 0,
-        "price": 15.0,
+        "units": 1,
+        "price": 16.0,
         "category": "monederos",
         "delete": 0,
         "image_url": "productos/monedero_carmen.webp",
@@ -1237,51 +1265,71 @@ export const productos =[
         "id": 95,
         "cod_product": "BP",
         "name": "Batidor Portatil",
-        "units": 0,
+        "units": 2,
         "price": 14.0,
         "category": "tecnología",
         "delete": 0,
-        "image_url":"productos/batidor-espumador-recargable.webp"
+        "variants": [
+      {
+        "variant_id": "BPP",
+        "type": "color",
+        "value": "#000000",
+        "name": "Batidor Premium",
+        "stock": 6,
+        "variant_price_adjust": 14.00,
+        "variant_image_url": "productos/batidor-espumador-recargable.webp"
+      },
+      {
+        "variant_id": "BPB",
+        "type": "color",
+        "value": "#ffffff",
+        "name": "Batidor Basico",
+        "stock": 6,
+        "variant_price_adjust": 12.00,
+        "variant_image_url": "productos/espumador_basico.webp"
+      },
+    ]
     },
     {
         "id": 70,
         "cod_product": "PDP",
         "name": "Pulseras de Pareja",
-        "units": 0,
+        "units":1,
         "price": 12.0,
         "category": "accesorios de pareja",
         "delete": 0,
         "image_url":"productos/pulseras de pareja dalaz shop.webp"
     },
-     {
+    
+      {
         "id": 73,
         "cod_product": "ADP",
         "name": "Anillos de Pareja",
-        "units": 0,
-        "price": 8.0,
+        "units": 1,
+        "price": 10.0,
         "category": "accesorios de pareja",
         "delete": 0,
         "variants": [
-                  {
-                    "variant_id": "AP",
-                    "type": "color",
-                    "value": "#000000",
-                    "name": "Anillos Principito",
-                    "stock": 0,
-                    "variant_price_adjust": 8.00,
-                    "variant_image_url": "productos/anillos_principito.webp"
-                  },
-                  {
-                    "variant_id": "ASL",
-                    "type": "color",
-               
-                    "value": "#000000",
-                    "name": "Anillos Sol y Luna",
-                    "stock": 0,
-                    "variant_price_adjust": 0.00,
-                    "variant_image_url": "productos/anillos_de_pareja.webp"
-                  }
-  ]
+             {
+                "variant_id": "ASL",
+                "type": "color",
+                "value": "#000000",
+                "name": "Anillos Sol y Luna",
+                "stock": 1,
+                "variant_price_adjust": 0.00,
+                "variant_image_url": "productos/anillos_de_pareja.webp"
+            },
+            {
+                "variant_id": "AP",
+                "type": "color",
+                "value": "#000000",
+                "name": "Anillos Principito",
+                "stock": 0,
+                "variant_price_adjust": 8.00,
+                "variant_image_url": "productos/anillos_principito.webp"
+            },
+           
+        ]
     },
   
     {
@@ -1309,18 +1357,37 @@ export const productos =[
         "id": 53,
         "cod_product": "BDC",
         "name": "Billetera de Caballero",
-        "units": 0,
-        "price": 12.00,
+        "units": 2,
+        "price": 13.00,
         "category": "billeteras",
         "delete": 0,
-        "image_url":"productos/billetera_canguro.webp"
+          "variants": [
+                  {
+                    "variant_id": "BL",
+                    "type": "color",
+                    "value": "#000000",
+                    "name": "Billetera Lisa",
+                    "stock": 1,
+                    "variant_price_adjust": 13.00,
+                    "variant_image_url": "productos/billetera_lisa.webp"
+                  },
+                   {
+                    "variant_id": "BT",
+                    "type": "color",
+                    "value": "#000000",
+                    "name": "Billetera Texturizada",
+                    "stock": 1,
+                    "variant_price_adjust": 13.00,
+                    "variant_image_url": "productos/billetera_texturizada.webp"
+                  },
+                ]
         
     },
      {
         "id": 105,
         "cod_product": "BPL",
         "name": "Base para Laptop",
-        "units": 0,
+        "units": 1,
         "price": 12.0,
         "category": "tecnología",
         "delete": 0,

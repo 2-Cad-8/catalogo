@@ -103,8 +103,8 @@ export const BlackFridayProductCard = ({ product, rate }) => {
 
           <h2 className="card-title text-gray-800 text-sm xl:text-xl mb-1">{product.name}</h2>
           
-          <p className="text-xs md:text-sm text-gray-500 h-5 overflow-hidden">
-            ¡Oferta por tiempo limitado! Haz clic para comprar.
+          <p className="text-xs md:text-xs text-gray-500 h-12 overflow-hidden">
+            Oferta válida hasta el 30/11. Aprovecha esta oportunidad haciendo clic en el botón
           </p>
 
           {/* Selectores de Variantes */}

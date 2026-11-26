@@ -1,5 +1,5 @@
 
-import {productos} from './products' 
+import {productos} from './productsfiltered' 
 import {blackFridayProducts} from './productsbf' 
 
 import  { useState, useEffect } from 'react';
@@ -91,7 +91,7 @@ useEffect(()=>{
         {/* FILTROS PARA MOSTRAR PRODUCTOS POR CATEGORIAS */}
         
           {/*Productos o CONTENIDO PRINCIPAL */}
-          {/* <h2 className='text-3xl font-bold ps-8 pb-8 text-red-600'> Ofertas de Black Friday</h2>
+          <h2 className='text-3xl font-bold ps-8 pb-8 text-red-600'> Ofertas de Black Friday</h2>
           <div className=' flex justify-between 2xl:justify-start 2xl:px-8 gap-x-1 gap-y-6 2xl:gap-x-8 w-full lg:max-w-8xl flex-wrap'>
             
           {isLoading && <span className="loading loading-spinner loading-xl text-pink-300"></span>}
@@ -101,7 +101,7 @@ useEffect(()=>{
             })}
             {errMsg && <p>Error: {errMsg}</p>}
           </div>
-          <h2 className='text-3xl font-bold p-8 text-slate-600'> Catálogo</h2>*/}
+          <h2 className='text-3xl font-bold p-8 text-slate-600'> Catálogo</h2>
           <div className='max-w-6xl xl:flex xl:justify-start xl:ms-4'>
               <Filter filter={selectedFilter} onSelectFilter={handleSelectFilter}/>
             {/*<MobileFilter filter={selectedFilter} onSelectFilter={handleSelectFilter}/>*/}

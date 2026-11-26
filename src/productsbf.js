@@ -14,17 +14,6 @@ export const blackFridayProducts = [
     image_url: "productos/tarjetero_unisex.webp"
   },
   {
-    id: 91,
-    cod_product: "MVP",
-    name: "Monedero Lima",
-    units: 1,
-    price: 7.0,
-    original_price: 11.0,
-    category: "monederos",
-    delete: 0,
-    image_url: "productos/monedero_verde_sm.webp"
-  },
-  {
     id: 16,
     cod_product: "MDCR",
     name: "Monedero de Corazón Negro",
@@ -57,6 +46,7 @@ export const blackFridayProducts = [
         "delete": 0,
         "image_url":"productos/anillos_dama.webp"
     },
+    /*
   {
     id: 88,
     cod_product: "LDSR",
@@ -67,7 +57,7 @@ export const blackFridayProducts = [
     category: "lentes de sol",
     delete: 0,
     image_url: "productos/lentes-de-sol-running.webp"
-  },
+  },*/
   {
     id: 36,
     cod_product: "COBL",
@@ -112,16 +102,7 @@ export const blackFridayProducts = [
     category: "carteras y bolsos",
     delete: 0,
     variants: [
-      {
-        variant_id: "SCF1",
-        type: "color",
-        value: "#000000",
-        name: "Tipo 1",
-        stock: 6,
-        variant_price_adjust: 5.0,
-        original_price: 7.0,
-        variant_image_url: "productos/straps_de_cartera_finos_1.webp"
-      },
+    
       {
         variant_id: "SCF2",
         type: "color",
@@ -131,7 +112,17 @@ export const blackFridayProducts = [
         variant_price_adjust: 5.0,
         original_price: 7.0,
         variant_image_url: "productos/straps_de_cartera_finos_2.webp"
-      }
+      },
+        {
+        variant_id: "SCF1",
+        type: "color",
+        value: "#000000",
+        name: "Tipo 1",
+        stock: 0,
+        variant_price_adjust: 5.0,
+        original_price: 7.0,
+        variant_image_url: "productos/straps_de_cartera_finos_1.webp"
+      },
     ]
   },
   {
@@ -150,7 +141,7 @@ export const blackFridayProducts = [
         "cod_product": "BDM",
         "name": "Bolso de Mimbre",
         "units": 1,
-        "price": 9.0,
+        "price": 10.0,
         "original_price": 17.0,
         "category": "carteras y bolsos",
         "delete": 0,
@@ -165,8 +156,19 @@ export const blackFridayProducts = [
         "original_price": 20.0,
         "category": "carteras y bolsos",
         "delete": 0,
-        "image_url":"productos/baguette_roja.webp"
+        "image_url":"productos/cartera_baguette_negra.webp"
     }, 
+       { 
+        "id":100,
+        "cod_product": "LPCC",
+        "name": "Luz Led",
+        "units": 1,
+        "price": 18.0,
+        "original_price": 25.0,
+        "category": "tecnología",
+        "delete": 0,
+        "image_url":"productos/luzLed.webp"
+    },
   {
     id: 61,
     cod_product: "MPHR",

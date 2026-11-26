@@ -14,6 +14,35 @@ export const productos = [
         "delete": 0,
         "image_url":"productos/MLR.webp"
     },
+     {
+        "id": 116,
+        "cod_product": "TCC",
+        "name": "Tazas Cute ",
+        "units": 2,
+        "price": 20.0,
+        "category": "otros",
+        "delete": 0,
+       "variants": [
+      {
+        "variant_id": "TK",
+        "type": "color",
+        "value": "#cc984f",
+        "name": "Taza Kitty",
+        "stock": 6,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/taza_kitty.webp"
+      },
+       {
+        "variant_id": "TS",
+        "type": "color",
+        "value": "#f37bbb",
+        "name": "Taza Samba",
+        "stock": 6,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/taza_samba.webp"
+      },
+    ]
+    },
    {
         "id": 109,
         "cod_product": "MDP",
@@ -23,6 +52,16 @@ export const productos = [
         "category": "tecnología",
         "delete": 0,
         "image_url":"productos/mechador.webp"
+    },
+    {
+        "id": 107,
+        "cod_product": "MCM",
+        "name": "Monedero Carmen",
+        "units": 1,
+        "price": 16.0,
+        "category": "monederos",
+        "delete": 0,
+        "image_url": "productos/monedero_carmen.webp"
     },
    {
         "id": 108,
@@ -106,7 +145,7 @@ export const productos = [
                 "type": "color",
                 "value": "rgb(175, 22, 22)",
                 "name": "Modelo Corazon",
-                "stock": 1,
+                "stock": 0,
                 "variant_price_adjust": 0.00,
                 "variant_image_url": "productos/portacosmeticos_corazones.webp"
             }
@@ -126,30 +165,12 @@ export const productos = [
         "id": 80,
         "cod_product": "GDD",
         "name": "Gorras de Dama",
-        "units": 3,
+        "units": 1,
         "price": 13.0,
         "category": "accesorios para dama",
         "delete": 0,
         "variants": [
-            {
-                "variant_id": "GDDG",
-                "type": "color",
-                "value": "#C49B12",
-                "name": "Gorra Girasoles Mostaza",
-                "stock": 1,
-                "variant_price_adjust": 0.00,
-                "variant_image_url": "productos/gorra-de-dama-amarilla-mostaza.webp"
-            },
-            {
-                "variant_id": "GDGA",
-                "type": "color",
-                "value": "#4c5d88",
-                "name": "Gorra Girasoles Azul",
-                "stock": 1,
-                "variant_price_adjust": 0.00,
-                "variant_image_url": "productos/girasol_azul.webp"
-            },
-            {
+             {
                 "variant_id": "GDGV",
                 "type": "color",
                 "value": "#000000",
@@ -158,6 +179,26 @@ export const productos = [
                 "variant_price_adjust": 14.00,
                 "variant_image_url": "productos/gorra_good_vibes.webp"
             },
+               {
+                "variant_id": "GDGA",
+                "type": "color",
+                "value": "#4c5d88",
+                "name": "Gorra Girasoles Azul",
+                "stock": 0,
+                "variant_price_adjust": 0.00,
+                "variant_image_url": "productos/girasol_azul.webp"
+            },
+            {
+                "variant_id": "GDDG",
+                "type": "color",
+                "value": "#C49B12",
+                "name": "Gorra Girasoles Mostaza",
+                "stock": 0,
+                "variant_price_adjust": 0.00,
+                "variant_image_url": "productos/gorra-de-dama-amarilla-mostaza.webp"
+            },
+         
+           
             {
                 "variant_id": "GDDP",
                 "type": "color",
@@ -183,7 +224,7 @@ export const productos = [
         "id": 87,
         "cod_product": "BVB",
         "name": "Bolso Viajero Puffy",
-        "units": 1,
+        "units": 0,
         "price": 40.0,
         "category": "carteras y bolsos",
         "delete": 0,
@@ -247,13 +288,13 @@ export const productos = [
                 "variant_image_url": "productos/collar_puzzle.webp"
             },
             {
-                "variant_id": "CCME",
+                "variant_id": "CDPC",
                 "type": "color",
                 "value": "#000000",
-                "name": "Collar Manos Entrelazadas",
-                "stock": 0,
+                "name": "Collar Llave y Candado",
+                "stock": 1,
                 "variant_price_adjust": 0.00,
-                "variant_image_url": "productos/collar_manos_entrelazadas.webp"
+                "variant_image_url": "productos/cadena_pareja_llave.webp"
             },
             {
                 "variant_id": "CI",
@@ -328,7 +369,7 @@ export const productos = [
                 "type": "color",
                 "value": "#971414ff",
                 "name": "Rojo ",
-                "stock": 0,
+                "stock": 3,
                 "variant_price_adjust": 0.00,
                 "variant_image_url": " productos/monedero_danna_rojo.webp"
             }
@@ -434,7 +475,7 @@ export const productos = [
         "id": 78,
         "cod_product": "CNN",
         "name": "Cartera Nuva",
-        "units": 2,
+        "units": 0,
         "price": 30.0,
         "category": "carteras y bolsos",
         "delete": 0,
@@ -444,7 +485,7 @@ export const productos = [
                 "type": "color",
                 "value": "#442808ff",
                 "name": "Marron Chocolate",
-                "stock": 6,
+                "stock": 0,
                 "variant_price_adjust": 0.00,
                 "variant_image_url": "productos/cartera_nuva_marron.webp"
             },
@@ -523,7 +564,7 @@ export const productos = [
         "id": 104,
         "cod_product": "BDCSM",
         "name": "Billetera Steve Maden",
-        "units": 1,
+        "units": 0,
         "price": 35.00,
         "category": "billeteras",
         "delete": 0,
@@ -553,7 +594,7 @@ export const productos = [
         "id": 55,
         "cod_product": "PDCF",
         "name": "Pulseras de Caballeo Finas",
-        "units": 3,
+        "units": 0,
         "price": 7.0,
         "category": "accesorios para caballeros",
         "delete": 0,
@@ -633,6 +674,16 @@ export const productos = [
                 "variant_image_url": "productos/pulsera_hombres_negra_grande.webp"
             }
         ]
+    },
+     {
+        "id": 105,
+        "cod_product": "BPL",
+        "name": "Base para Laptop",
+        "units": 1,
+        "price": 12.0,
+        "category": "tecnología",
+        "delete": 0,
+        "image_url":"productos/base_para_laptop.webp"
     },
     {
         "id": 54,
@@ -741,6 +792,35 @@ export const productos = [
         "delete": 0,
         "image_url":"productos/sobres_para_agenda_financiera.webp"
     },
+ {
+        "id": 95,
+        "cod_product": "BP",
+        "name": "Batidor Portatil",
+        "units": 2,
+        "price": 14.0,
+        "category": "tecnología",
+        "delete": 0,
+        "variants": [
+      {
+        "variant_id": "BPP",
+        "type": "color",
+        "value": "#000000",
+        "name": "Batidor Premium",
+        "stock": 6,
+        "variant_price_adjust": 14.00,
+        "variant_image_url": "productos/batidor-espumador-recargable.webp"
+      },
+      {
+        "variant_id": "BPB",
+        "type": "color",
+        "value": "#ffffff",
+        "name": "Batidor Basico",
+        "stock": 6,
+        "variant_price_adjust": 12.00,
+        "variant_image_url": "productos/espumador_basico.webp"
+      },
+    ]
+    },
     {
         "id": 90,
         "cod_product": "BBI",
@@ -778,6 +858,36 @@ export const productos = [
                 "variant_image_url": "productos/cartera_ima_verdeOliva.webp"
             }
         ]
+    },
+     {
+        "id": 53,
+        "cod_product": "BDC",
+        "name": "Billetera de Caballero",
+        "units": 2,
+        "price": 13.00,
+        "category": "billeteras",
+        "delete": 0,
+          "variants": [
+                  {
+                    "variant_id": "BL",
+                    "type": "color",
+                    "value": "#000000",
+                    "name": "Billetera Lisa",
+                    "stock": 1,
+                    "variant_price_adjust": 13.00,
+                    "variant_image_url": "productos/billetera_lisa.webp"
+                  },
+                   {
+                    "variant_id": "BT",
+                    "type": "color",
+                    "value": "#000000",
+                    "name": "Billetera Texturizada",
+                    "stock": 1,
+                    "variant_price_adjust": 13.00,
+                    "variant_image_url": "productos/billetera_texturizada.webp"
+                  },
+                ]
+        
     },
     {
         "id": 29,
@@ -866,16 +976,7 @@ export const productos = [
             }
         ]
     },
-    { 
-        "id":100,
-        "cod_product": "LPCC",
-        "name": "Luz Led",
-        "units": 1,
-        "price": 25.0,
-        "category": "tecnología",
-        "delete": 0,
-        "image_url":"productos/luzLed.webp"
-    },
+ 
     { 
         "id":101,
         "cod_product": "BDCM",
@@ -896,49 +997,34 @@ export const productos = [
         "delete": 0,
         "image_url":"productos/anillo-piedra-cuadrada-plateado.webp"
     },
-
-   // ==========================================
-   // 2. PRODUCTOS AGOTADOS (UNITS === 0)
-   // ==========================================
-   /* {
-        "id": 107,
-        "cod_product": "MCM",
-        "name": "Monedero Carmen",
-        "units": 0,
-        "price": 15.0,
-        "category": "monederos",
-        "delete": 0,
-        "image_url": "productos/monedero_carmen.webp"
-    },
-    {
-        "id": 95,
-        "cod_product": "BP",
-        "name": "Batidor Portatil",
-        "units": 0,
-        "price": 14.0,
-        "category": "tecnología",
-        "delete": 0,
-        "image_url":"productos/batidor-espumador-recargable.webp"
-    },
-    {
+     {
         "id": 70,
         "cod_product": "PDP",
         "name": "Pulseras de Pareja",
-        "units": 0,
+        "units": 1,
         "price": 12.0,
         "category": "accesorios de pareja",
         "delete": 0,
         "image_url":"productos/pulseras de pareja dalaz shop.webp"
     },
-    {
+       {
         "id": 73,
         "cod_product": "ADP",
         "name": "Anillos de Pareja",
-        "units": 0,
-        "price": 8.0,
+        "units": 1,
+        "price": 10.0,
         "category": "accesorios de pareja",
         "delete": 0,
         "variants": [
+             {
+                "variant_id": "ASL",
+                "type": "color",
+                "value": "#000000",
+                "name": "Anillos Sol y Luna",
+                "stock": 1,
+                "variant_price_adjust": 0.00,
+                "variant_image_url": "productos/anillos_de_pareja.webp"
+            },
             {
                 "variant_id": "AP",
                 "type": "color",
@@ -948,17 +1034,17 @@ export const productos = [
                 "variant_price_adjust": 8.00,
                 "variant_image_url": "productos/anillos_principito.webp"
             },
-            {
-                "variant_id": "ASL",
-                "type": "color",
-                "value": "#000000",
-                "name": "Anillos Sol y Luna",
-                "stock": 0,
-                "variant_price_adjust": 0.00,
-                "variant_image_url": "productos/anillos_de_pareja.webp"
-            }
+           
         ]
     },
+
+   // ==========================================
+   // 2. PRODUCTOS AGOTADOS (UNITS === 0)
+   // ==========================================
+   /* 
+   
+   
+ 
     {
         "id": 64,
         "cod_product": "CMB",
@@ -979,26 +1065,8 @@ export const productos = [
         "delete": 0,
         "image_url":"productos/cartera_kvy.webp"
     },
-    {
-        "id": 53,
-        "cod_product": "BDC",
-        "name": "Billetera de Caballero",
-        "units": 0,
-        "price": 12.00,
-        "category": "billeteras",
-        "delete": 0,
-        "image_url":"productos/billetera_canguro.webp"
-    },
-    {
-        "id": 105,
-        "cod_product": "BPL",
-        "name": "Base para Laptop",
-        "units": 0,
-        "price": 12.0,
-        "category": "tecnología",
-        "delete": 0,
-        "image_url":"productos/base_para_laptop.webp"
-    },
+   
+   
     {
         "id": 94,
         "cod_product": "MRL",
