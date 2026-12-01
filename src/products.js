@@ -159,16 +159,6 @@ export const productos =[
         "image_url":"productos/cartera_trix.webp"
     },
     {
-        "id": 91,
-        "cod_product": "MVP",
-        "name": "Monedero Lima",
-        "units": 1,
-        "price": 14.0,
-        "category": "monederos",
-        "delete": 0,
-        "image_url": "productos/monedero_verde_sm.webp",
-    },
-    {
         "id": 92,
         "cod_product": "MRP",
         "name": "Monedero Tora",
@@ -274,29 +264,12 @@ export const productos =[
         "id": 80,
         "cod_product": "GDD",
         "name": "Gorras de Dama",
-        "units": 3,
+        "units": 1,
         "price": 13.0,
         "category": "accesorios para dama",
         "delete": 0,
         "variants": [
       
-     {
-        "variant_id": "GDDG",
-        "type": "color",
-        "value": "#C49B12",
-        "name": "Gorra Girasoles Mostaza",
-        "stock": 1,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "productos/gorra-de-dama-amarilla-mostaza.webp"
-      },{
-        "variant_id": "GDGA",
-        "type": "color",
-        "value": "#4c5d88",
-        "name": "Gorra Girasoles Azul",
-        "stock": 1,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "productos/girasol_azul.webp"
-      },
       {
         "variant_id": "GDGV",
         "type": "color",
@@ -305,6 +278,24 @@ export const productos =[
         "stock": 1,
         "variant_price_adjust": 14.00,
         "variant_image_url": "productos/gorra_good_vibes.webp"
+      },
+      
+     {
+        "variant_id": "GDDG",
+        "type": "color",
+        "value": "#C49B12",
+        "name": "Gorra Girasoles Mostaza",
+        "stock": 0,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/gorra-de-dama-amarilla-mostaza.webp"
+      },{
+        "variant_id": "GDGA",
+        "type": "color",
+        "value": "#4c5d88",
+        "name": "Gorra Girasoles Azul",
+        "stock": 0,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/girasol_azul.webp"
       },
        {
         "variant_id": "GDDP",
@@ -326,26 +317,6 @@ export const productos =[
         "category": "carteras y bolsos",
         "delete": 0,
         "image_url":"productos/bolso-para-maquillaje-grande.webp"
-    },
-    {
-        "id": 88,
-        "cod_product": "LDSR",
-        "name": "Lentes de Sol Running",
-        "units": 1,
-        "price": 10.0,
-        "category": "lentes de sol",
-        "delete": 0,
-        "image_url":"productos/lentes-de-sol-running.webp"
-    },
-     {
-        "id": 87,
-        "cod_product": "BVB",
-        "name": "Bolso Viajero Puffy",
-        "units": 1,
-        "price": 40.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/bolso-viajero-puffy-beige.webp"
     },
      {
         "id": 97,
@@ -443,17 +414,6 @@ export const productos =[
         "category": "carteras y bolsos",
         "delete": 0,
         "image_url":"productos/cartera_oval_blanca.webp"
-    },
-
-    {
-        "id": 40,
-        "cod_product": "CMPA",
-        "name": "Cartera Marron Pequeña Armada",
-        "units": 1,
-        "price": 20.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url": "productos/cartera_marron_armada_small.webp"
     },
     {
         "id": 45,
@@ -614,37 +574,6 @@ export const productos =[
         ]
     },
     {
-        "id": 78,
-        "cod_product": "CNN",
-        "name": "Cartera Nuva",
-        "units": 2,
-        "price": 30.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "variants":[
-                        {
-        "variant_id": "CNM",
-        "type": "color",
-        "value": "#442808ff",
-        "name": "Marron Chocolate",
-        "stock": 6,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "productos/cartera_nuva_marron.webp"
-      },
-      
-                          {
-        "variant_id": "CNN",
-        "type": "color",
-        "value": "#000000",
-        "name": "Negro",
-        "stock": 0,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "productos/cartera_nuditos_negra.webp"
-      },
-      
-        ]
-    },
-    {
         "id": 31,
         "cod_product": "LSDA",
         "name": "Lentes de Sol Aviador",
@@ -756,17 +685,6 @@ export const productos =[
         "image_url":"productos/billetera_timberland.webp"
         
     },
-     {
-        "id": 104,
-        "cod_product": "BDCSM",
-        "name": "Billetera Steve Maden",
-        "units": 0,
-        "price": 35.00,
-        "category": "billeteras",
-        "delete": 0,
-        "image_url":"productos/billetera_steveMaden.webp"
-        
-    },  
     {
         "id": 106,
         "cod_product": "BDCP",
@@ -782,7 +700,7 @@ export const productos =[
         "cod_product": "BDM",
         "name": "Bolso de Mimbre",
         "units": 1,
-        "price": 16.0,
+        "price": 17.0,
         "category": "carteras y bolsos",
         "delete": 0,
         "image_url":"productos/bolso_mimbre.webp"
@@ -816,16 +734,6 @@ export const productos =[
         "category": "carteras y bolsos",
         "delete": 0,
         "image_url":"productos/bolso_para_manicurista.webp"
-    },
-    {
-        "id": 55,
-        "cod_product": "PDCF",
-        "name": "Pulseras de Caballeo Finas",
-        "units": 0,
-        "price": 7.0,
-        "category": "accesorios para caballeros",
-        "delete": 0,
-        "image_url":"productos/pulsera_de_caballero_inmantada_duo.webp"
     },
       {
         "id": 74,
@@ -868,7 +776,7 @@ export const productos =[
                 "type": "color",
                 "value": "#000000",
                 "name": "Modelo MP",
-                "stock": 6,
+                "stock": 0,
                 "variant_price_adjust": 0.00,
                 "variant_image_url": "productos/pulsera_de_Caballero_marron_detalles_plateados.webp"
       },
@@ -958,15 +866,7 @@ export const productos =[
         "category": "carteras y bolsos",
         "delete": 0,
         "variants":[
-              {
-                "variant_id": "SCF1",
-                "type": "color",
-                "value": "#000000",
-                "name": "Tipo 1",
-                "stock": 6,
-                "variant_price_adjust": 0.00,
-                "variant_image_url": "productos/straps_de_cartera_finos_1.webp"
-      },
+             
         {
                 "variant_id": "SCF2",
                 "type": "color",
@@ -975,7 +875,16 @@ export const productos =[
                 "stock": 6,
                 "variant_price_adjust": 0.00,
                 "variant_image_url": "productos/straps_de_cartera_finos_2.webp"
-      }
+      },
+       {
+                "variant_id": "SCF1",
+                "type": "color",
+                "value": "#000000",
+                "name": "Tipo 1",
+                "stock": 0,
+                "variant_price_adjust": 0.00,
+                "variant_image_url": "productos/straps_de_cartera_finos_1.webp"
+      },
         ]
     },
     {
@@ -1170,7 +1079,7 @@ export const productos =[
                 "value": "#000000",
                 "name": "Estampada",
                 "stock": 6,
-                "variant_price_adjust": 18.00,
+                "variant_price_adjust": 19.00,
                 "variant_image_url": "productos/funda_laptop_estampada.webp"
               },
                 {
@@ -1178,8 +1087,8 @@ export const productos =[
                 "type": "color",
                 "value": "#000000",
                 "name": "Negro",
-                "stock": 0,
-                "variant_price_adjust": 16.00,
+                "stock": 1,
+                "variant_price_adjust": 17.00,
                 "variant_image_url": "productos/funda_laptop_negra.webp"
               },
         ]
@@ -1194,15 +1103,7 @@ export const productos =[
         "delete": 0,
         "variants":[
             
-       {
-        "variant_id": "IPMF",
-        "type": "color",
-        "value": "#F73995",
-        "name": "Fucsia",
-        "stock": 1,
-        "variant_price_adjust": 0.00,
-        "variant_image_url": "productos/imanOjodeGato.webp"
-      } ,
+       
         {
         "variant_id": "IPMM",
         "type": "color",
@@ -1211,7 +1112,16 @@ export const productos =[
         "stock": 1,
         "variant_price_adjust": 0.00,
         "variant_image_url": "productos/iman-ojo-de-gato-morado.webp"
-      }
+      },
+       {
+                "variant_id": "SCF1",
+                "type": "color",
+                "value": "#000000",
+                "name": "Tipo 1",
+                "stock": 0,
+                "variant_price_adjust": 0.00,
+                "variant_image_url": "productos/straps_de_cartera_finos_1.webp"
+      },
 
         ]
         
@@ -1246,11 +1156,6 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/anillo-piedra-cuadrada-plateado.webp"
     },
-    
-
-   // ==========================================
-   // 2. PRODUCTOS AGOTADOS (UNITS === 0)
-   // ==========================================
     {
         "id": 107,
         "cod_product": "MCM",
@@ -1300,7 +1205,6 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/pulseras de pareja dalaz shop.webp"
     },
-    
       {
         "id": 73,
         "cod_product": "ADP",
@@ -1330,28 +1234,6 @@ export const productos =[
             },
            
         ]
-    },
-  
-    {
-        "id": 64,
-        "cod_product": "CMB",
-        "name": "Cartera Maxi",
-        "units": 0,
-        "price": 30.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_maxi.webp"
-    },
-    {
-        "id": 72,
-        "cod_product": "CKVY",
-        "name": "Cartera KVY",
-        "units": 0,
-        "price": 35.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_kvy.webp"
-        
     },
     {
         "id": 53,
@@ -1393,6 +1275,113 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/base_para_laptop.webp"
     },
+
+   // ==========================================
+   // 2. PRODUCTOS AGOTADOS (UNITS === 0)
+   // ==========================================
+    {
+        "id": 88,
+        "cod_product": "LDSR",
+        "name": "Lentes de Sol Running",
+        "units": 0,
+        "price": 10.0,
+        "category": "lentes de sol",
+        "delete": 0,
+        "image_url":"productos/lentes-de-sol-running.webp"
+    },
+     {
+        "id": 87,
+        "cod_product": "BVB",
+        "name": "Bolso Viajero Puffy",
+        "units": 0,
+        "price": 40.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/bolso-viajero-puffy-beige.webp"
+    },
+    {
+        "id": 40,
+        "cod_product": "CMPA",
+        "name": "Cartera Marron Pequeña Armada",
+        "units": 0,
+        "price": 20.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url": "productos/cartera_marron_armada_small.webp"
+    },
+    {
+        "id": 78,
+        "cod_product": "CNN",
+        "name": "Cartera Nuva",
+        "units": 0,
+        "price": 30.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "variants":[
+                        {
+        "variant_id": "CNM",
+        "type": "color",
+        "value": "#442808ff",
+        "name": "Marron Chocolate",
+        "stock": 0,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/cartera_nuva_marron.webp"
+      },
+      
+                          {
+        "variant_id": "CNN",
+        "type": "color",
+        "value": "#000000",
+        "name": "Negro",
+        "stock": 0,
+        "variant_price_adjust": 0.00,
+        "variant_image_url": "productos/cartera_nuditos_negra.webp"
+      },
+      
+        ]
+    },
+     {
+        "id": 104,
+        "cod_product": "BDCSM",
+        "name": "Billetera Steve Maden",
+        "units": 0,
+        "price": 35.00,
+        "category": "billeteras",
+        "delete": 0,
+        "image_url":"productos/billetera_steveMaden.webp"
+        
+    },  
+    {
+        "id": 55,
+        "cod_product": "PDCF",
+        "name": "Pulseras de Caballero Finas",
+        "units": 0,
+        "price": 7.0,
+        "category": "accesorios para caballeros",
+        "delete": 0,
+        "image_url":"productos/pulsera_de_caballero_inmantada_duo.webp"
+    },
+    {
+        "id": 64,
+        "cod_product": "CMB",
+        "name": "Cartera Maxi",
+        "units": 0,
+        "price": 30.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_maxi.webp"
+    },
+    {
+        "id": 72,
+        "cod_product": "CKVY",
+        "name": "Cartera KVY",
+        "units": 0,
+        "price": 35.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_kvy.webp"
+        
+    },
     {
         "id": 94,
         "cod_product": "MRL",
@@ -1407,6 +1396,17 @@ export const productos =[
    // ==========================================
    // 3. PRODUCTOS COMENTADOS (DESACTIVADOS)
    // ==========================================
+    /*
+    {
+        "id": 91,
+        "cod_product": "MVP",
+        "name": "Monedero Lima",
+        "units": 1,
+        "price": 14.0,
+        "category": "monederos",
+        "delete": 0,
+        "image_url": "productos/monedero_verde_sm.webp",
+    },*/
     /*{
         "id": 69,
         "cod_product": "LLDP",
