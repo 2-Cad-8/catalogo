@@ -1,4 +1,4 @@
-//last id 116 NEXT AVAILABLE> 117
+//last id 117 NEXT AVAILABLE> 118
 
 export const productos =[
    // ==========================================
@@ -13,6 +13,16 @@ export const productos =[
         "category": "monederos",
         "delete": 0,
         "image_url":"productos/MLR.webp"
+    },
+    {
+        "id": 117,
+        "cod_product": "MML",
+        "name": "Monedero Lane Mini ",
+        "units": 3,
+        "price": 14.0,
+        "category": "monederos",
+        "delete": 0,
+        "image_url":"productos/mini_lane.webp"
     },
     {
         "id": 116,
@@ -147,16 +157,6 @@ export const productos =[
         "category": "carteras y bolsos",
         "delete": 0,
         "image_url":"productos/cartera_noir.webp"
-    },
-    {
-        "id": 111,
-        "cod_product": "CT",
-        "name": "Cartera Trix",
-        "units": 1,
-        "price": 28.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/cartera_trix.webp"
     },
     {
         "id": 92,
@@ -328,34 +328,6 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/bolso_para_laptop_beige.webp"
     },
-     {
-        "id": 85,
-        "cod_product": "PP",
-        "name": "Porta Pasaporte",
-        "units": 1,
-        "price": 15.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-       "variants": [
-      {
-        "variant_id": "PPN",
-        "type": "color",
-        "value": "#000000",
-        "name": "Negro",
-        "stock": 6,
-        "variant_price_adjust": 15.00,
-        "variant_image_url": "productos/porta-pasaporte-negro.webp"
-      },
-      {
-        "variant_id": "PPA",
-        "type": "color",
-        "value": "#000000",
-        "name": "Azul Marino",
-        "stock": 6,
-        "variant_price_adjust": 13.00,
-        "variant_image_url": "productos/porta-pasaporte-azul.webp"
-      }]
-    },
       {
         "id": 79,
         "cod_product": "CDP",
@@ -526,7 +498,7 @@ export const productos =[
         "type": "color",
         "value": "#000000",
         "name": "Negro",
-        "stock": 3,
+        "stock": 0,
         "variant_price_adjust": 12.00,
         "variant_image_url": "productos/correas_negras.webp"
       },
@@ -1258,7 +1230,7 @@ export const productos =[
                     "type": "color",
                     "value": "#000000",
                     "name": "Billetera Texturizada",
-                    "stock": 1,
+                    "stock": 0,
                     "variant_price_adjust": 13.00,
                     "variant_image_url": "productos/billetera_texturizada.webp"
                   },
@@ -1279,6 +1251,44 @@ export const productos =[
    // ==========================================
    // 2. PRODUCTOS AGOTADOS (UNITS === 0)
    // ==========================================
+    {
+        "id": 111,
+        "cod_product": "CT",
+        "name": "Cartera Trix",
+        "units": 0,
+        "price": 28.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/cartera_trix.webp"
+    },
+     {
+        "id": 85,
+        "cod_product": "PP",
+        "name": "Porta Pasaporte",
+        "units": 0,
+        "price": 15.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+       "variants": [
+      {
+        "variant_id": "PPN",
+        "type": "color",
+        "value": "#000000",
+        "name": "Negro",
+        "stock": 0,
+        "variant_price_adjust": 15.00,
+        "variant_image_url": "productos/porta-pasaporte-negro.webp"
+      },
+      {
+        "variant_id": "PPA",
+        "type": "color",
+        "value": "#000000",
+        "name": "Azul Marino",
+        "stock": 0,
+        "variant_price_adjust": 13.00,
+        "variant_image_url": "productos/porta-pasaporte-azul.webp"
+      }]
+    },
     {
         "id": 88,
         "cod_product": "LDSR",
