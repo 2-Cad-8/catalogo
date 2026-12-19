@@ -697,16 +697,7 @@ export const productos =[
         "delete": 0,
         "image_url":"productos/boho.webp"
     }, 
-    {
-        "id": 75,
-        "cod_product": "BM",
-        "name": "Bolso para Manicurista",
-        "units": 2,
-        "price": 30.0,
-        "category": "carteras y bolsos",
-        "delete": 0,
-        "image_url":"productos/bolso_para_manicurista.webp"
-    },
+   
       {
         "id": 74,
         "cod_product": "CBG",
@@ -1349,6 +1340,16 @@ export const productos =[
       },
       
         ]
+    },
+     {
+        "id": 75,
+        "cod_product": "BM",
+        "name": "Bolso para Manicurista",
+        "units": 0,
+        "price": 30.0,
+        "category": "carteras y bolsos",
+        "delete": 0,
+        "image_url":"productos/bolso_para_manicurista.webp"
     },
      {
         "id": 104,
